@@ -70,6 +70,7 @@
   * Setting storage
   * Sample data source
   * Local Notifications
+  * Accessibility https://blog.xamarin.com/accessbility-xamarin-forms/
 * V1.1
   * Suspend / resume
 * V2
