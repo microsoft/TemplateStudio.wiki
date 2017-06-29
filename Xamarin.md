@@ -8,8 +8,9 @@
 * [Xam] Page and feature non-template versions
 * [WTS] template pages
 
-## Testing guidance / deployment guidance
+## Guidance / deployment guidance
 * point at [Xamarin Live Player](https://developer.xamarin.com/guides/cross-platform/live/)
+* https://github.com/xamarin/XamarinComponents#xamarin-supported-open-source-components
 
 ## Frameworks
 * Prism is preferred Xamarin framework
