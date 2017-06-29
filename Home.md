@@ -6,7 +6,7 @@ Here is where we'll be keeping our notes, specs and thoughts.  We will not be us
 * Right click add
 * [Accessibility](Accessibility)
 * [Localization](Localization)
-* [Visual Basic](Visual Basic)
+* [Visual Basic](Visual-Basic)
 * [Xamarin](Xamarin)
 * [Fluent](Fluent)
 
