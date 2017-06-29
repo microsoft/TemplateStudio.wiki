@@ -1,4 +1,5 @@
-* **Both templates and our tool must be accessible**
+**Both templates and our tool must be accessible**
+
 * [[#494](../../issues/494)]- narrator support (name / role properties on controls)
   * narrator reads -> AutomatedProperty.Name, type of control
   * https://msdn.microsoft.com/en-us/library/windows/desktop/dd318521(v=vs.85).aspx
