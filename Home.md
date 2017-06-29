@@ -7,4 +7,5 @@ Upcoming work:
 * Accessibility
 * Localization
 * Visual Basic
-* Xamarin
+* [Xamarin](https://github.com/Microsoft/WindowsTemplateStudio/wiki/Xamarin)
+* [Fluent](https://github.com/Microsoft/WindowsTemplateStudio/wiki/Fluent)
