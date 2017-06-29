@@ -4,8 +4,8 @@ Here is where we'll be keeping our notes, specs and thoughts.  We will not be us
 
 Upcoming work:
 * Right click add
-* Accessibility
+* [Accessibility](Accessibility)
 * Localization
 * Visual Basic
-* [Xamarin](https://github.com/Microsoft/WindowsTemplateStudio/wiki/Xamarin)
-* [Fluent](https://github.com/Microsoft/WindowsTemplateStudio/wiki/Fluent)
+* [Xamarin](Xamarin)
+* [Fluent](Fluent)
