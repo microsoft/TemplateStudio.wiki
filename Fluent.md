@@ -1,7 +1,7 @@
 ### Master Detail
 * Connected Animation (RS2/3 safe)
 * Reveal
-  * Master list
+  * Master list [this should be for free if targeting RS3 w/ list view]
 * Detail Page 
   * Parallax
   * Header
