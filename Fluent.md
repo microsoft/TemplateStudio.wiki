@@ -10,7 +10,7 @@
 * Acrylic Toolbar
 
 ### Settings
-* Acrylic On/Off
+* Acrylic On/Off [this is a system setting, don't do this]
 
 ### UWP Community Toolkit
 * Hamburger Menu
