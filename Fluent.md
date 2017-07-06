@@ -9,9 +9,6 @@
 ### Web View
 * Acrylic Toolbar
 
-### Settings
-* Acrylic On/Off [this is a system setting, don't do this]
-
 ### UWP Community Toolkit
 * Hamburger Menu
   * Add Acrylic
