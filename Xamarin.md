@@ -68,7 +68,7 @@ Primary work tracking issue: https://github.com/Microsoft/WindowsTemplateStudio/
   * Chart -> have to figure out [clint to reach out to Telerik]
   * Grid -> test POC.  have to figure out [clint to reach out to Telerik]
 
-##Features
+## Features
 * V1
   * Setting storage
   * Sample data source
