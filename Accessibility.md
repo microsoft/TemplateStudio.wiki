@@ -9,3 +9,7 @@
   * https://github.com/ThePacielloGroup/CCA-Win/releases/ to help
   * [crutkas] I have an idea on how we can test this quickly and validate our colors but requires new page
 * [[#491](../../issues/491)] - interactions w/ high contrast theme and w/ right colors
+
+
+## things to review
+* [Code viewer has hardcoded font size](https://github.com/Microsoft/WindowsTemplateStudio/pull/722)
