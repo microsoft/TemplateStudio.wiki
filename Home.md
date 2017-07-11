@@ -9,6 +9,7 @@ Here is where we'll be keeping our notes, specs and thoughts.  We will not be us
 * [Visual Basic](Visual-Basic)
 * [Xamarin](Xamarin)
 * [Fluent](Fluent)
+* [Tidy up list](Tidy-up-list)
 
 ## Documentation
 
