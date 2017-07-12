@@ -4,3 +4,4 @@
 - [ ] [refactor and centralize GetTempPath](https://github.com/Microsoft/WindowsTemplateStudio/issues/666)
 - [ ] centralized lib for file writing class
 - [ ] [Unify template for summary in file->new](https://github.com/Microsoft/WindowsTemplateStudio/issues/758)
+- [ ] [Unify overlay style](https://github.com/Microsoft/WindowsTemplateStudio/issues/759)
