@@ -1,5 +1,6 @@
--  [ ] [centralized lib for writing Date-Time -> (debugging)](https://github.com/Microsoft/WindowsTemplateStudio/issues/692)
--  [ ] [MSSolutionBuild](https://github.com/Microsoft/WindowsTemplateStudio/issues/667)
--  [ ] [todo cleanup](https://github.com/Microsoft/WindowsTemplateStudio/issues/665)
--  [ ] [refactor and centralize GetTempPath](https://github.com/Microsoft/WindowsTemplateStudio/issues/666)
--  [ ] centralized lib for file writing class
+- [ ] [centralized lib for writing Date-Time -> (debugging)](https://github.com/Microsoft/WindowsTemplateStudio/issues/692)
+- [ ] [MSSolutionBuild](https://github.com/Microsoft/WindowsTemplateStudio/issues/667)
+- [ ] [todo cleanup](https://github.com/Microsoft/WindowsTemplateStudio/issues/665)
+- [ ] [refactor and centralize GetTempPath](https://github.com/Microsoft/WindowsTemplateStudio/issues/666)
+- [ ] centralized lib for file writing class
+- [ ] [Unify template for summary in file->new](https://github.com/Microsoft/WindowsTemplateStudio/issues/758)
