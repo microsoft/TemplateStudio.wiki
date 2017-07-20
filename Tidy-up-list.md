@@ -6,3 +6,4 @@
 - [ ] [Unify template for summary in file->new](https://github.com/Microsoft/WindowsTemplateStudio/issues/758)
 - [ ] [Unify overlay style](https://github.com/Microsoft/WindowsTemplateStudio/issues/759)
 - [ ] [this keyword audit](https://github.com/Microsoft/WindowsTemplateStudio/issues/847)
+- [ ] [async/await audit](http://github.com/Microsoft/WindowsTemplateStudio/issues/851)
