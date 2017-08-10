@@ -7,3 +7,4 @@
 - [ ] [Unify overlay style](https://github.com/Microsoft/WindowsTemplateStudio/issues/759)
 - [ ] [this keyword audit](https://github.com/Microsoft/WindowsTemplateStudio/issues/847)
 - [ ] [async/await audit](http://github.com/Microsoft/WindowsTemplateStudio/issues/851)
+- [ ] [use of namespaces inline audit](https://github.com/Microsoft/WindowsTemplateStudio/issues/924)
