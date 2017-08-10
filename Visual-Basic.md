@@ -4,7 +4,7 @@ The basic plan is:
 
 - [x] Enable the ability to generate projects in VB
 - [x] Enable the generation of empty versions of all projects
-- [ ] Merge changes to the core framework code back into dev before templates
+- [x] Merge changes to the core framework code back into dev before templates (will be in v1.3)
 - [ ] Convert all existing (C#) pages
 - [ ] Convert all existing (C#) features
 
@@ -14,7 +14,7 @@ The basic plan is:
 Where additional help would be greatly appreciated:
 - Review consistency of the generated VB code
 - Feedback on improving the generated VB code
-- Help creating the templates
+- Help to create the templates
 - Test the functionality, semantics, & conventions in the generated VB code. If you "live" in VB, does the generated code look right?
   
 
