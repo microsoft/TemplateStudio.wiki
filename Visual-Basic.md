@@ -1,6 +1,6 @@
-Visual Basic support is being implemented on an ad-hoc basis at the moment in [this branch](https://github.com/Microsoft/WindowsTemplateStudio/tree/VisualBasic) and is being done by converting existing C# templates.
+Visual Basic support is currently planned for version 1.4 and development is underway in [this branch](https://github.com/Microsoft/WindowsTemplateStudio/tree/Issue863-VBTemplates). Progress can be tracked in [this issue](https://github.com/Microsoft/WindowsTemplateStudio/issues/863).
 
-The basic plan is:
+The high level plan is:
 
 - [x] Enable the ability to generate projects in VB
 - [x] Enable the generation of empty versions of all projects
@@ -21,3 +21,5 @@ Where additional help would be greatly appreciated:
 Still to be determined:
 - How best to keep functionality consistent between C# & VB going forward?
 - How to manage the C# template changes and additions that were made since the VB branch was started?
+
+The plan for both of these is that new work will continue in C# and then changes will be ported to VB. We'll need some scripts to monitor this.
