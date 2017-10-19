@@ -1,4 +1,4 @@
-First get the files to locate. If is the first time we send the files to locate, we obtain all the files that can be located using this command:
+First get the files to locate. If is the first time we send the files to be localized, we obtain all the files that can be localized by using this command:
 
 	localization ext -s "WTS_project_folder" -d "destination_folder"
 	
@@ -6,7 +6,7 @@ Example:
 
 	localization ext -s "C:\Users\myuser\Documents\Projects\WindowsTemplateStudio" -d "C:\Users\myusers\Desktop\localFileFolder"
 
-Next time we need to send files to localize, we can use a commitSHA or TagName to get the files modified from that point:
+Next time we need to send files to be localized, we can use a commitSHA or TagName to get the files modified from that point:
 
   filter by tag:
 
