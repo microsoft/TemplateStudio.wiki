@@ -1,3 +1,5 @@
+The localization tool is located [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/dev/code/tools/Localization). You can build and run it to generate the language variation files.
+
 First get the files to locate. If is the first time we send the files to be localized, we obtain all the files that can be localized by using this command:
 
 	localization ext -s "WTS_project_folder" -d "destination_folder"
