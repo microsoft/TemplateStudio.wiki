@@ -20,7 +20,7 @@
 2. Generated Code
     * Code review
     * Templates with UI -> Get a review from design team
-    * Accessibility: Review accessibility checklist (docs/accessibility.md)
+    * Accessibility: Review [accessibility checklist](../../blob/dev/docs/accessibility.md)
     * Localization Ready: Review all texts and error messages in code are retrieved from a localizable resource (Resources.resw)
     * Comments & "WTS TODO"s
       * Review comments are relevant and understandable
