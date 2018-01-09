@@ -9,6 +9,10 @@ We also have another Shared Project (WtsXamarinUWP.Mobile) for code sharing betw
 
 We use the Shared project in the current implementation on the recommendation of the Xamarin team and will make it easier for us to migrate to the Net Standard platform in the future.
 
+The most important advantage in this approach is that the UWP client application can leverage all the native UWP platform features without any limitation as well as shares the main services, models and helpers with the mobile apps. In the same sense, mobile apps (Xamarin Forms) share will reuse the core elements and will share views and presentation logic among iOS and Android. Other advantage would appear in a mid-term period considering that the UWP templates created to fit within this approach can be shared with the non-Xamarin part of WTS.   
+
+As a drawback for this approach to mention that the solution code will be a bit more complex than having sepparated applications for mobile and desktop (trying to use inheritance to reduce code duplication would lead to more complexity) and some code for the views (for sure in simple views) will be need to be duplicated among Uwp native app and the mobile shared project.
+
 ## Projects Details:
 | Project | Project Type | Description
 | --- | --- | --- |
