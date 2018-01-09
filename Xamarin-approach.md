@@ -3,15 +3,15 @@
 <img src ="https://user-images.githubusercontent.com/12777039/34729071-f9761996-f55b-11e7-8bf4-f47f395e0136.png" />
 </p>
 
-This structure allows us to share code between a Xamarin app and a native UWP app. We have a Shared project (WtsXamarinUWP.Core) that contains the common helpers, services and models for the supported platforms.
+This structure allows us to share code between a Xamarin app and a native UWP app. We have a Shared project (WtsXamarinUWP.Core) that contains the common helpers, services, and models for the supported platforms.
 
 We also have another Shared Project (WtsXamarinUWP.Mobile) for code sharing between iOS and Android platforms (mobile apps).
 
 We use the Shared project in the current implementation on the recommendation of the Xamarin team and will make it easier for us to migrate to the Net Standard platform in the future.
 
-The most important advantage in this approach is that the UWP client application can leverage all the native UWP platform features without any limitation as well as shares the main services, models and helpers with the mobile apps. In the same sense, mobile apps (Xamarin Forms) share will reuse the core elements and will share views and presentation logic among iOS and Android. Other advantage would appear in a mid-term period considering that the UWP templates created to fit within this approach can be shared with the non-Xamarin part of WTS.   
+The most important advantage in this approach is that the UWP client application can leverage all the native UWP platform features without any limitation as well as shares the main services, models and helpers with the mobile apps. In the same sense, mobile apps (Xamarin Forms) share will reuse the core elements and will share views and presentation logic among iOS and Android. Another advantage would appear in a mid-term period considering that the UWP templates created to fit within this approach can be shared with the non-Xamarin part of WTS.   
 
-As a drawback for this approach to mention that the solution code will be a bit more complex than having sepparated applications for mobile and desktop (trying to use inheritance to reduce code duplication would lead to more complexity) and some code for the views (for sure in simple views) will be need to be duplicated among Uwp native app and the mobile shared project.
+As a drawback for this approach to mention that the solution code will be a bit more complex than having separated applications for mobile and desktop (trying to use inheritance to reduce code duplication would lead to more complexity) and some code for the views (for sure in simple views) will need to be duplicated among Uwp native app and the mobile shared project.
 
 A sample PoC with this approach can be found [here](https://github.com/dgomezc/WindowsTemplateStudio/tree/xamarin-uwpnative-poc)
 
@@ -39,7 +39,7 @@ A sample PoC with this approach can be found [here](https://github.com/dgomezc/W
 | --- | --- |
 | Controls | Xamarin custom users controls |
 | Models | Shared models among mobile projects (if required) |
-| Services | Specific service implementations among mobile projects (if required) - in example: Storage implementation based on Xamarin |
+| Services | Specific service implementations among mobile projects (if required) - for example: Storage implementation based on Xamarin |
 | ViewModels | Specialized view models shared between iOS and Android |
 | Views | Shared views (Xamarin forms based) shared between iOS and Android |
 |...|
