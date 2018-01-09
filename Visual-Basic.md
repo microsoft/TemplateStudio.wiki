@@ -1,25 +1,10 @@
-Visual Basic support is currently planned for version 1.5 (hopefully) and development is underway in [this branch](https://github.com/Microsoft/WindowsTemplateStudio/tree/Issue863-VBTemplates). Progress can be tracked in [this issue](https://github.com/Microsoft/WindowsTemplateStudio/issues/863).
+Visual Basic support is currently planned for version 1.7. 
 
-The high-level plan is:
+The generated VB projects will have equivalent functionality with the C# versions, but will not support the Prism or Caliburn.Micro frameworks.
 
-- [x] Enable the ability to generate projects in VB
-- [x] Enable the generation of empty versions of all projects
-- [x] Merge changes to the core framework code back into dev before templates (will be in v1.3)
-- [ ] Convert all existing (C#) pages
-- [ ] Convert all existing (C#) features
+Ongoing development is being done on a C#-first basis but we will continue to port or make equivalent changes to the VB versions of the templates as appropriate.
 
+If you notice a discrepancy between the output of the C# and VB templates please [raise an issue](https://github.com/Microsoft/WindowsTemplateStudio/issues/new) to report this. Also, raise issues if you can suggest ways for improving the generated projects.
 
-  
+We have a number of manual and automated processes to maintain parity between the two sets of output but can't be certain we'll always catch everything. Please help maintain and improve the output of the VB versions if you can. Even if you think it's just a small suggestion, it'll be greatly appreciated.
 
-Where additional help would be greatly appreciated:
-- Review consistency of the generated VB code
-- Feedback on improving the generated VB code
-- Help to create the templates
-- Test the functionality, semantics, & conventions in the generated VB code. If you "live" in VB, does the generated code look right?
-  
-
-Still to be determined:
-- ~How best to keep functionality consistent between C# & VB going forward?~
-- ~How to manage the C# template changes and additions that were made since the VB branch was started?~
-
-The plan for both of these is that new work will continue in C# and then changes will be ported to VB. Scripts exist in the "_utils" folder to identify changes to existing C# templates and any templates which do not have VB versions.
