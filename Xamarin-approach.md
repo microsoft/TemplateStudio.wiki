@@ -1,6 +1,6 @@
 ## Projects Diagram:
 <p align="center">
-<img src ="https://user-images.githubusercontent.com/12777039/34729071-f9761996-f55b-11e7-8bf4-f47f395e0136.png" />
+<img src ="https://user-images.githubusercontent.com/12777039/34765323-716a4f40-f5f1-11e7-8f3c-c8697435cc29.png" />
 </p>
 
 This structure allows us to share code between a Xamarin app and a native UWP app. We have a Shared project (WtsXamarinUWP.Core) that contains the common helpers, services, and models for the supported platforms.
