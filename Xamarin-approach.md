@@ -1,4 +1,3 @@
-## Projects Diagram:
 <p align="center">
 <img src ="https://user-images.githubusercontent.com/12777039/34765323-716a4f40-f5f1-11e7-8f3c-c8697435cc29.png" />
 </p>
