@@ -18,30 +18,30 @@ A sample PoC with this approach can be found [here](https://github.com/Microsoft
 ## Projects Details:
 | Project | Project Type | Description
 | --- | --- | --- |
-| **WtsXamarinUWP.Core** | Shared | Common code shared among UWP Native and Xamarin |
-| **WtsXamarinUWP.Mobile** | Shared | Contains code shared by mobile projects (iOS and Android). Will handle the app initialization and activation for Xamarin projects |
+| **WtsXamarinUWP.Core** | Net Standard | Common code shared among UWP Native and Xamarin |
+| **WtsXamarinUWP.Mobile** | Net Standard | Contains code shared by mobile projects (iOS and Android). Will handle the app initialization and activation for Xamarin projects |
 | **WtsXamarinUWP.iOS** | Xamarin | Specific implementations for iOS under Xamarin forms |
 | **WtsXamarinUWP.Android** | Xamarin | Specific implementations for Android under Xamarin forms |
 | **WtsXamarinUWP.UWP** | UWP | Native UWP implementations |
 
 
-#### Shared Core project detail:
+#### Core project detail:
 | Namespace | Main Responsibility
 | --- | --- |
-| Helpers | Common helpers (Observable, Json, Singleton…) |
-| Models | Common shared models (base clases or abstract classes if required) |
-| Services | Common shared services (interfaces or abstract classes if required) (i.e. Data Access) |
+| Helpers | Common helpers for the app (Observable, Json, Singleton…) |
+| Models | Common models for the app (base clases or abstract classes if required) |
+| Services | Common services for the app (interfaces or abstract classes if required) (i.e. Data Access) |
 |...|
 
 
-#### Shared mobile project detail:
+#### Mobile project detail:
 | Namespace | Main Responsibility
 | --- | --- |
 | Controls | Xamarin custom users controls |
 | Models | Shared models among mobile projects (if required) |
 | Services | Specific service implementations among mobile projects (if required) - for example: Storage implementation based on Xamarin |
 | ViewModels | Specialized view models shared between iOS and Android |
-| Views | Shared views (Xamarin forms based) shared between iOS and Android |
+| Views | Views (Xamarin forms based) shared between iOS and Android |
 |...|
 
 
