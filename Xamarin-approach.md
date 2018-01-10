@@ -13,7 +13,7 @@ The most important advantage in this approach is that the UWP client application
 
 As a drawback for this approach to mention that the solution code will be a bit more complex than having separated applications for mobile and desktop (trying to use inheritance to reduce code duplication would lead to more complexity) and some code for the views (for sure in simple views) will need to be duplicated among Uwp native app and the mobile shared project.
 
-A sample PoC with this approach can be found [here](https://github.com/dgomezc/WindowsTemplateStudio/tree/xamarin-uwpnative-poc)
+A sample PoC with this approach can be found [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/xamarin-infra/poc/WtsXamarinUWP)
 
 ## Projects Details:
 | Project | Project Type | Description
