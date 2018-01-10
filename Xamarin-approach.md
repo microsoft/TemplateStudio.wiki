@@ -45,7 +45,7 @@ A sample PoC with this approach can be found [here](https://github.com/dgomezc/W
 |...|
 
 
-#### IOs project detail:
+#### iOS project detail:
 | Namespace | Main Responsibility
 | --- | --- |
 | Services | Specific or concrete implementations of services for iOS (if required) |
