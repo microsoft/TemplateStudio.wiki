@@ -2,11 +2,9 @@
 <img src ="https://user-images.githubusercontent.com/12777039/34765323-716a4f40-f5f1-11e7-8f3c-c8697435cc29.png" />
 </p>
 
-This structure allows us to share code between a Xamarin app and a native UWP app. We have a Shared project (WtsXamarinUWP.Core) that contains the common helpers, services, and models for the supported platforms.
+This structure allows us to share code between a Xamarin app and a native UWP app. We have a .NET Standard library (WtsXamarinUWP.Core) that contains the common helpers, services, and models for the supported platforms.
 
-We also have another Shared Project (WtsXamarinUWP.Mobile) for code sharing between iOS and Android platforms (mobile apps).
-
-We use the Shared project in the current implementation on the recommendation of the Xamarin team and will make it easier for us to migrate to the Net Standard platform in the future.
+We also have another .NET Standard library (WtsXamarinUWP.Mobile) for code sharing between iOS and Android platforms (mobile apps).
 
 The most important advantage in this approach is that the UWP client application can leverage all the native UWP platform features without any limitation as well as shares the main services, models and helpers with the mobile apps. In the same sense, mobile apps (Xamarin Forms) share will reuse the core elements and will share views and presentation logic among iOS and Android. Another advantage would appear in a mid-term period considering that the UWP templates created to fit within this approach can be shared with the non-Xamarin part of WTS.   
 
@@ -17,8 +15,8 @@ A sample PoC with this approach can be found [here](https://github.com/Microsoft
 ## Projects Details:
 | Project | Project Type | Description
 | --- | --- | --- |
-| **WtsXamarinUWP.Core** | Net Standard | Common code shared among UWP Native and Xamarin |
-| **WtsXamarinUWP.Mobile** | Net Standard | Contains code shared by mobile projects (iOS and Android). Will handle the app initialization and activation for Xamarin projects |
+| **WtsXamarinUWP.Core** | .NET Standard | Common code shared among UWP Native and Xamarin |
+| **WtsXamarinUWP.Mobile** | .NET Standard | Contains code shared by mobile projects (iOS and Android). Will handle the app initialization and activation for Xamarin projects |
 | **WtsXamarinUWP.iOS** | Xamarin | Specific implementations for iOS under Xamarin forms |
 | **WtsXamarinUWP.Android** | Xamarin | Specific implementations for Android under Xamarin forms |
 | **WtsXamarinUWP.UWP** | UWP | Native UWP implementations |
