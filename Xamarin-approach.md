@@ -2,24 +2,24 @@
 <img src ="https://user-images.githubusercontent.com/12777039/34766820-02a17e44-f5f6-11e7-84cf-59451fa9f862.png" />
 </p>
 
-This structure allows us to share code between a Xamarin app and a native UWP app. We have a .NET Standard library (WtsXamarinUWP.Core) that contains the common helpers, services, and models for the supported platforms.
+This structure allows us to share code between a Xamarin app and a native UWP app. We have a .NET Standard library (WtsXPlat.Core) that contains the common helpers, services, and models for the supported platforms.
 
-We also have another .NET Standard library (WtsXamarinUWP.Mobile) for code sharing between iOS and Android platforms (mobile apps).
+We also have another .NET Standard library (WtsXPlat.Mobile) for code sharing between iOS and Android platforms (mobile apps).
 
 The most important advantage in this approach is that the UWP client application can leverage all the native UWP platform features without any limitation as well as shares the main services, models and helpers with the mobile apps. In the same sense, mobile apps (Xamarin Forms) share will reuse the core elements and will share views and presentation logic among iOS and Android. Another advantage would appear in a mid-term period considering that the UWP templates created to fit within this approach can be shared with the non-Xamarin part of WTS.   
 
 As a drawback for this approach to mention that the solution code will be a bit more complex than having separated applications for mobile and desktop (trying to use inheritance to reduce code duplication would lead to more complexity) and some code for the views (for sure in simple views) will need to be duplicated among Uwp native app and the mobile shared project.
 
-A sample PoC with this approach can be found [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/xamarin-infra/poc/WtsXamarinUWP)
+A sample PoC with this approach can be found [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/xamarin-infra/poc/WtsXPlat)
 
 ## Projects Details:
 | Project | Project Type | Description
 | --- | --- | --- |
-| **WtsXamarinUWP.Core** | .NET Standard | Common code shared among UWP Native and Xamarin |
-| **WtsXamarinUWP.Mobile** | .NET Standard | Contains code shared by mobile projects (iOS and Android). Will handle the app initialization and activation for Xamarin projects |
-| **WtsXamarinUWP.iOS** | Xamarin | Specific implementations for iOS under Xamarin forms |
-| **WtsXamarinUWP.Android** | Xamarin | Specific implementations for Android under Xamarin forms |
-| **WtsXamarinUWP.UWP** | UWP | Native UWP implementations |
+| **WtsXPlat.Core** | .NET Standard | Common code shared among UWP Native and Xamarin |
+| **WtsXPlat.Mobile** | .NET Standard | Contains code shared by mobile projects (iOS and Android). Will handle the app initialization and activation for Xamarin projects |
+| **WtsXPlat.iOS** | Xamarin | Specific implementations for iOS under Xamarin forms |
+| **WtsXPlat.Android** | Xamarin | Specific implementations for Android under Xamarin forms |
+| **WtsXPlat.UWP** | UWP | Native UWP implementations |
 
 
 #### Core project detail:
