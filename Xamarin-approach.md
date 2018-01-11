@@ -1,5 +1,5 @@
 <p align="center">
-<img src ="https://user-images.githubusercontent.com/12777039/34766820-02a17e44-f5f6-11e7-84cf-59451fa9f862.png" />
+<img src ="https://user-images.githubusercontent.com/12777039/34826428-c4c321c2-f6d6-11e7-8987-43bcc062416b.png" />
 </p>
 
 This structure allows us to share code between a Xamarin app and a native UWP app. We have a .NET Standard library (WtsXPlat.Core) that contains the common helpers, services, and models for the supported platforms.
