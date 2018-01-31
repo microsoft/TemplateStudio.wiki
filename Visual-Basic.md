@@ -1,6 +1,6 @@
-Visual Basic support is currently planned for version 1.7. 
+Visual Basic support was added in version 1.7. 
 
-The generated VB projects will have equivalent functionality with the C# versions, but will not support the Prism or Caliburn.Micro frameworks.
+The generated VB projects have equivalent functionality with the C# versions but do not support the Prism or Caliburn.Micro frameworks.
 
 Ongoing development is being done on a C#-first basis but we will continue to port or make equivalent changes to the VB versions of the templates as appropriate.
 
