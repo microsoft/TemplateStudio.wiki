@@ -1,69 +1,21 @@
-<p align="center">
-<img src ="https://user-images.githubusercontent.com/12777039/34826428-c4c321c2-f6d6-11e7-8987-43bcc062416b.png" />
-</p>
+# Creating Cross-Platform experiences with Window's Template Studio
 
-This structure allows us to share code between a Xamarin app and a native UWP app. We have a .NET Standard library (WtsXPlat.Core) that contains the common helpers, services, and models for the supported platforms.
+It's common to want a supporting mobile app to accompany the desktop, UWP app created with WTS. We’re looking to add this but it’s a big step, and we want first to confirm that what we’re thinking about is what the community wants.
 
-We also have another .NET Standard library (WtsXPlat.Mobile) for code sharing between iOS and Android platforms (mobile apps).
+* We plan to add the ability to include mobile apps for iOS and Android in the same solution
+* These new mobile apps will use Xamarin.Forms, while continuing to build the desktop app with native UWP.
+* The mobile apps will share some code amongst themselves and some with the UWP app.
+* All the apps will be created to work with the same data sources and have the ability to create workflows that can continue when switching between devices.
 
-The most important advantage in this approach is that the UWP client application can leverage all the native UWP platform features without any limitation as well as shares the main services, models and helpers with the mobile apps. In the same sense, mobile apps (Xamarin Forms) share will reuse the core elements and will share views and presentation logic among iOS and Android. Another advantage would appear in a mid-term period considering that the UWP templates created to fit within this approach can be shared with the non-Xamarin part of WTS.   
+If you don’t want to use this new functionality, you’ll still be able to continue to use WTS to create UWP apps as you can now.
 
-As a drawback for this approach to mention that the solution code will be a bit more complex than having separated applications for mobile and desktop (trying to use inheritance to reduce code duplication would lead to more complexity) and some code for the views (for sure in simple views) will need to be duplicated among Uwp native app and the mobile shared project.
+We’ll continue to support and enhance WTS to help anyone wanting to create a UWP app on its own or with an accompanying mobile experience.
 
-A sample PoC with this approach can be found [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/xamarin-infra/poc/WtsXPlat)
+We hope this plan will meet the needs of the majority of scenarios, but we’d love your feedback.
 
-## Projects Details:
-| Project | Project Type | Description
-| --- | --- | --- |
-| **WtsXPlat.Core** | .NET Standard | Common code shared among UWP Native and Xamarin |
-| **WtsXPlat.Mobile** | .NET Standard | Contains code shared by mobile projects (iOS and Android). Will handle the app initialization and activation for Xamarin projects |
-| **WtsXPlat.iOS** | Xamarin | Specific implementations for iOS under Xamarin forms |
-| **WtsXPlat.Android** | Xamarin | Specific implementations for Android under Xamarin forms |
-| **WtsXPlat.UWP** | UWP | Native UWP implementations |
+* Does this sound helpful?
+* Would you use it?
+* Do you want/need something that wouldn’t be possible based on the description above?
+* Do you have any questions, comments, or suggestions?
 
-
-#### Core project detail:
-| Namespace | Main Responsibility
-| --- | --- |
-| Helpers | Common helpers for the app (Observable, Json, Singleton…) |
-| Models | Common models for the app (base clases or abstract classes if required) |
-| Services | Common services for the app (interfaces or abstract classes if required) (i.e. Data Access) |
-|...|
-
-
-#### Mobile project detail:
-| Namespace | Main Responsibility
-| --- | --- |
-| Controls | Xamarin custom users controls |
-| Models | Shared models among mobile projects (if required) |
-| Services | Specific service implementations among mobile projects (if required) - for example: Storage implementation based on Xamarin |
-| ViewModels | Specialized view models shared between iOS and Android |
-| Views | Views (Xamarin forms based) shared between iOS and Android |
-|...|
-
-
-#### iOS project detail:
-| Namespace | Main Responsibility
-| --- | --- |
-| Services | Specific or concrete implementations of services for iOS (if required) |
-|...|
-
-
-#### Android project detail:
-| Namespace | Main Responsibility
-| --- | --- |
-| Services | Specific or concrete implementations of services for Android (if required) |
-|...|
-
-
-#### UWP project detail:
-| Namespace | Main Responsibility
-| --- | --- |
-| Activation| Activation handling for UWP app |
-| Controls | UWP custom users controls |
-| Helpers | Specific or concrete implementations of models for UWP (if required) |
-| Services | Specific or concrete implementations of services for UWP (if required) |
-| ViewModels | Specializations for ViewModels in UWP |
-| Strings | Localized resource files |
-| Views | Specializations for Views in UWP |
-|...|
+Please provide your feedback by [commenting on #312 issue](https://github.com/Microsoft/WindowsTemplateStudio/issues/321)
