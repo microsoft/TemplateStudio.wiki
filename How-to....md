@@ -1,4 +1,4 @@
-##  ... create a new project
+##  ... create a new project:
 
 1. Install the extension following the steps from [Installing the Extension](https://github.com/Microsoft/WindowsTemplateStudio/blob/dev/docs/getting-started-extension.md)	
 2. Open Visual Studio
@@ -27,8 +27,37 @@
 8. Review your project configuration
 	The project details configuration works like a shopping card. It provides an overview about everything you configured for your project and allows adjustments.
     * **Dropdowns:** The project type/design pattern dropdown allows you to change project type and design pattern. If you change it, your project will be reset, a warning is shown if you already added pages/features 
-    * **Delete:**: You can delete pages/features using the Del key or the delete button. If there is a dependency on the template it cannot be deleted and warning is shown. The last page cannot be deleted, there must always be at least one page
+    * **Delete:** You can delete pages/features using the Del key or the delete button. If there is a dependency on the template it cannot be deleted and warning is shown. The last page cannot be deleted, there must always be at least one page
     * **Reorder:** You can reorder the pages (except settings page) by drag and drop or with Ctrl + Arrow Keys 
     * **Change names:** You can rename pages/features as described above
 
 9) Create: By clicking on create your project is created.
+
+## ... add a new page or feature:
+
+Once your project is created you can add new pages/features.
+
+1. Open the context menu on the project node
+2. Select Windows Template Studio -> Add page or Add feature
+	
+3. Select a page/feature. Only one page/feature can be selected at a time.
+
+   _Details: By clicking the details link you can see a description of the template, the author, licenses and dependencies._
+		
+4. Click next
+5. Review the changes:
+   The changes summary view allows you to preview the changes that will be introduced in your project. 
+
+   Files are shown in 4 categories on a list on the right side:
+    * Modified files:
+      Files that will be modified. Observe the changes in the code viewer in the center of the wizard
+    * New Files:
+      New files that will be added to your project. Observe the new files code in the code viewer.
+    * Unchanged Files:
+      Files that were generated for the new page/feature but already where in your project and have not been modified
+    * Failed merges:
+      To include the new feature/page WTS tried to modify files from your project, but could not do so.
+      The center of the screen shows the reason of the error message and the code that was tried to be introduced.
+			
+6. Create: Click create to integrate the changes in your project. There is the option to check "Do not merge changes" which will result in a generation in a temporary folder.
+
