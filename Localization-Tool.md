@@ -1,29 +1,32 @@
-The localization tool is located [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/dev/code/tools/Localization). You can build and run it to generate the language variation files.
+The localization tool is located [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/dev/code/tools/Localization). You can build and run it to extract files for localization or verify language variations.
 
-First get the files to locate. If is the first time we send the files to be localized, we obtain all the files that can be localized by using this command:
+### Extract files to localization
 
-	localization ext -s "WTS_project_folder" -d "destination_folder"
-	
+This tool compares two WTS folders and obtains the locatable files that have differences between the two folders with its language variants and maintaining the folder structure. Extract files executing the following command:
+
+	localization ext -o "original_WTS_project_folder" -a "actual_WTS_project_folder" -d "destination_folder"
+
+where:
+
+- original_WTS_project_folder: initial version of WTS to compare. Normally we will obtain this version using the tag created the last time localization files were sent (it´s explained later).
+
+- actual_WTS_project_folder: current version of WTS. This version is the last commit in the dev branch.
+
+- destination_folder: Destination folder where we will obtain the extraction result. The following subfolders will be created:
+
+	- original: contains the locatable files found in the "original_WTS_project_folder" folder.
+	- actual: contains the locatable files found in the "actual_WTS_project_folder" folder.
+	- diff: contains the files with differences between the "actual" and "original" folder, maintaining the WTS folder structure and variations of all the languages.    
+
 Example:
 
-	localization ext -s "C:\Users\myuser\Documents\Projects\WindowsTemplateStudio" -d "C:\Users\myusers\Desktop\localFileFolder"
+	localization ext -o "C:\Users\myuser\Documents\Projects\WindowsTemplateStudio_Old" -a "C:\Users\myuser\Documents\Projects\WindowsTemplateStudio" -d "C:\Users\myusers\Desktop\localFileFolder"
 
-Next time we need to send files to be localized, we can use a commitSHA or TagName to get the files modified from that point:
+Once the extractor is done we will send the contents of the "diff" folder to the translation team. We will also create a tag in the current commit of the dev branch. So we mark the last sending of localizable files and the next time we use the tool, we will use this tag to obtain "original_WTS_project_folder".
 
-  filter by tag:
+When the translated files are returned and are verified, we commit to github to update WTS with last variation languages.
 
-    localization ext -s "WTS_project_folder" -d "destination_folder" -t "tag_name"
-
-filter by commit:
-
-    localization ext -s "WTS_project_folder" -d "destination_folder" -c "commitSHA"
-
-Examples:
-
-	localization ext -s "C:\Users\myuser\Documents\Projects\WindowsTemplateStudio" -d "C:\Users\myusers\Desktop\localFileFolder" -t "Version1.4"
-	localization ext -s "C:\Users\myuser\Documents\Projects\WindowsTemplateStudio" -d "C:\Users\myusers\Desktop\localFileFolder" -c "5146616e2846a273412cc42d60532b240514eeb2"
-
-The extracted folder contains the same file structure as in the WTS solution. When the translated files are returned, must be overwritten in the WTS folder.
+### Verify localization files
 
 We can verify the received files are correct and not missing resx values executing the next command:
 
@@ -33,4 +36,6 @@ Example:
 
 	localization verify -s "C:\Users\myuser\Documents\Projects\WindowsTemplateStudio"
 
-Once we have overwritten the files and are verified, we commit to github, and optionally we can create a tag. One of these two values is necessary to mark the last sending of localizable files, and the next time extract only the files modified from this commit or tag.
+
+
+
