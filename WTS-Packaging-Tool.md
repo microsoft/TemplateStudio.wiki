@@ -43,8 +43,6 @@ Example:
 
 `WtsTool.exe publish -a "myaccount" -f c:\templates\Templates.mstx -e Dev -k mykey -v 0.14.0.1`
 
-***
-
 ### List Versions
 Lists all available versions from an environment.
 
@@ -60,7 +58,7 @@ Example:
 
 `WTSTool.exe list-versions -e "Dev" -d`
 
-### Download
+### Download package
 Downloads the specified package
 
 `WTSTool.exe download -e "env"- v "version" -d "destination-dir"`
@@ -76,7 +74,7 @@ Example:
 
 `WTSTool.exe download -e "Dev"- v "0.14" -d "c:\temp"`
 
-### Info: 
+### Package Info: 
 Gets the info for a specified package
 
 `WtsTool.exe package-task -i "info"`
