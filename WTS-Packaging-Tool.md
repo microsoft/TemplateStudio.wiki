@@ -1,6 +1,6 @@
 The WTS Packaging Tool is located [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/dev/code/tools/WtsTool). It is mainly used to prepare and publish template packages, but has also functionality to list, download and get info from available packages.
 
-### Prepare package: 
+### Prepare package 
 Allows you to prepare a folder for packaging. Gives the possibility to exclude folders from the final package. Adds a file with the version information to the package.
 
 `WtsTool.exe package-task -p "prepare_dir" -e "exclude" -v "version"`
@@ -11,9 +11,10 @@ where:
 * version: Version number (mayor.minor.build.revision) to be prepared. 
 
 Example:
+
 `WtsTool package-task -p c:\code\WTS\templates -e ".*Test" -v 0.1.0.0`
 
-### Create Package:
+### Create Package
 Allows you to create a package from a folder. If you specify a cert thumbprint the package will be signed.  
 
 `WtsTool.exe package-task -n "template_folder" -f "out-file" -c "cert"`
@@ -23,6 +24,7 @@ Where:
 * cert (optional): Certificate thumbprint to be used in the package creation
 
 Example:
+
 `WtsTool.exe package-task -n c:\code\Preparation_v0.1.0.0\Templates -f c:\code\Latest\Templates.mstx `
 
 ### Publish Package:
@@ -41,7 +43,9 @@ Example:
 
 `WtsTool.exe publish -a "myaccount" -f c:\templates\Templates.mstx -e Dev -k mykey -v 0.14.0.1`
 
-### List Versions:
+***
+
+### List Versions
 Lists all available versions from an environment.
 
 `WtsTool.exe list-version -e "env" -s -d -b`
@@ -69,6 +73,7 @@ Where:
 * c (config): Download the configuration file from the CDN.
 	
 Example: 
+
 `WTSTool.exe download -e "Dev"- v "0.14" -d "c:\temp"`
 
 ### Info: 
@@ -80,6 +85,7 @@ Where:
 * info: Gets the information from the package file specified.
 
 Example:
+
 `WtsTool.exe info -i c:\code\Latest\Templates.mstx `
 
 ### Extract Package:
