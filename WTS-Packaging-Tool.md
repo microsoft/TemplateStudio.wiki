@@ -1,6 +1,6 @@
 The WTS Packaging Tool is located [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/dev/code/tools/WtsTool). It is mainly used to prepare and publish template packages, but has also functionality to list, download and get info from available packages.
 
-## Prepare package: 
+### Prepare package: 
 Allows you to prepare a folder for packaging. Gives the possibility to exclude folders from the final package. Adds a file with the version information to the package.
 
 `WtsTool.exe package-task -p "prepare_dir" -e "exclude" -v "version"`
@@ -13,7 +13,7 @@ where:
 Example:
 `WtsTool package-task -p c:\code\WTS\templates -e ".*Test" -v 0.1.0.0`
 
-## Create Package:
+### Create Package:
 Allows you to create a package from a folder. If you specify a cert thumbprint the package will be signed.  
 
 `WtsTool.exe package-task -n "template_folder" -f "out-file" -c "cert"`
@@ -25,7 +25,7 @@ Where:
 Example:
 `WtsTool.exe package-task -n c:\code\Preparation_v0.1.0.0\Templates -f c:\code\Latest\Templates.mstx `
 
-## Publish Package:
+### Publish Package:
 Publishes a templates package to the specified environment.
 
 `WtsTool.exe publish -a "storage-account" -k "storage-key" -e "environment" -f "file" -v "version"`
@@ -41,7 +41,7 @@ Example:
 
 `WtsTool.exe publish -a "myaccount" -f c:\templates\Templates.mstx -e Dev -k mykey -v 0.14.0.1`
 
-## List Versions:
+### List Versions:
 Lists all available versions from an environment.
 
 `WtsTool.exe list-version -e "env" -s -d -b`
@@ -56,7 +56,7 @@ Example:
 
 `WTSTool.exe list-versions -e "Dev" -d`
 
-## Download
+### Download
 Downloads the specified package
 
 `WTSTool.exe download -e "env"- v "version" -d "destination-dir"`
@@ -71,7 +71,7 @@ Where:
 Example: 
 `WTSTool.exe download -e "Dev"- v "0.14" -d "c:\temp"`
 
-## Info: 
+### Info: 
 Gets the info for a specified package
 
 `WtsTool.exe package-task -i "info"`
@@ -82,7 +82,7 @@ Where:
 Example:
 `WtsTool.exe info -i c:\code\Latest\Templates.mstx `
 
-## Extract Package:
+### Extract Package:
 Extracts the package content.
 
 `WtsTool.exe package-task -x "extract" -d "destination-dir"`
