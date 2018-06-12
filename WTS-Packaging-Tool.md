@@ -1,7 +1,7 @@
 The WTS Packaging Tool is located [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/dev/code/tools/WtsTool). It is mainly used to prepare and publish template packages, but has also functionality to list, download and get info from available packages.
 
 ### Prepare package 
-Allows you to prepare a folder for packaging. Gives the possibility to exclude folders from the final package. Adds a file with the version information to the package.
+Allows you to prepare a folder for packaging. Gives the possibility to exclude folders from the final package and adds a file with the version information to the package.
 
 `WtsTool.exe package-task -p "prepare_dir" -e "exclude" -v "version"`
 
