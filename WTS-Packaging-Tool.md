@@ -6,8 +6,8 @@ Allows you to prepare a folder for packaging. Gives the possibility to exclude f
 `WtsTool.exe package-task -p "prepare_dir" -e "exclude" -v "version"`
 
 where:
-* prepare_dir: Makes a copy of the specified folder applying filters (if any). Overwrite contents if already exists. This will normally point to your local template repository folder, [folder_you_cloned_WTS]\templates.  
-* exclude: Applies the exclusion filters to the preparation directory by excluding the directories with names matching the specified patterns (C# Regular expressions). Separated by ;. For example ".*Test" is used to exclude the test templates.
+* prepare_dir: folder to be copied. This will normally point to your local template repository folder, [folder_you_cloned_WTS]\templates.  
+* exclude: exclusion filters to be applied to the preparation directory. This will exclude from the copy the directories with names matching the specified patterns (C# Regular expressions). Separated by ;. For example ".*Test" is used to exclude the test templates.
 * version: Version number (mayor.minor.build.revision) to be prepared. 
 
 Example:
@@ -65,7 +65,7 @@ Downloads the specified package
 
 Where:
 * env: Environment. Valid values: Pro, Pre, Dev or Test
-* Version: Download a concrete version of templates package for the specified environment. Downloads the most recent matching version.
+* Version: version of templates package to download. If only part of the version is specified the most recent matching version is downloaded
 * destination-dir: Destination directory for download.
 * latest: Download the latest available version of templates package for the specified environment.
 * c (config): Download the configuration file from the CDN.
@@ -77,10 +77,10 @@ Example:
 ### Package Info: 
 Gets the info for a specified package
 
-`WtsTool.exe package-task -i "info"`
+`WtsTool.exe package-task -i "package_filename"`
 
 Where: 
-* info: Gets the information from the package file specified.
+* package_filename: Filename of the package you want to get the info for.
 
 Example:
 
@@ -89,10 +89,10 @@ Example:
 ### Extract Package:
 Extracts the package content.
 
-`WtsTool.exe package-task -x "extract" -d "destination-dir"`
+`WtsTool.exe package-task -x "package_filename" -d "destination-dir"`
 
 Where:
-* Extract: Extract the contents from the package specified
+* package_filename: Package file name you want to extract the contents for
 * destination-dir: Destionation directory path to be used for extraction
 
 Example:
