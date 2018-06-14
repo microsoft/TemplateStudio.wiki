@@ -18,6 +18,7 @@ Example:
 Allows you to create a package from a folder. If you specify a cert thumbprint the package will be signed.  
 
 `WtsTool.exe package-task -n "template_folder" -f "out-file" -c "cert"`
+
 Where:
 * template_folder: contents in the folder specified in this option will be used to create the package.
 * out-file: Output file name (myfile.mstx) to be used for package creation
