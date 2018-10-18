@@ -3,16 +3,18 @@ The WTS Packaging Tool is located [here](https://github.com/Microsoft/WindowsTem
 ### Prepare package 
 Allows you to prepare a folder for packaging. Gives the possibility to exclude folders from the final package and adds a file with the version information to the package.
 
-`WtsTool.exe package-task -p "prepare_dir" -e "exclude" -v "version"`
+`WtsTool.exe package-task -p "prepare_dir" -e "exclude" -v "version"  -t "target-platform" -l "language"`
 
 where:
 * prepare_dir: folder to be copied. This will normally point to your local template repository folder, [folder_you_cloned_WTS]\templates.  
-* exclude: exclusion filters to be applied to the preparation directory. This will exclude from the copy the directories with names matching the specified patterns (C# Regular expressions). Separated by ;. For example ".*Test" is used to exclude the test templates.
+* exclude: exclusion filters to be applied to the preparation directory. This will exclude from the copy the directories with names matching the specified patterns (C# Regular expressions). Separated by ;. For example "StyleCop" is used to exclude the StyleCop test templates.
 * version: Version number (mayor.minor.build.revision) to be prepared. 
+* target-platform: Includes only templates of the specified platform. 
+* language: Includes only templates of the specified language.
 
 Example:
 
-`WtsTool package-task -p c:\code\WTS\templates -e ".*Test" -v 0.1.0.0`
+`WtsTool package-task -p c:\code\WTS\templates -e "StyleCop" -v 0.1.0.0  -t "Uwp" -l "C#"`
 
 ### Create Package
 Allows you to create a package from a folder. If you specify a cert thumbprint the package will be signed.  
@@ -26,12 +28,12 @@ Where:
 
 Example:
 
-`WtsTool.exe package-task -n c:\code\Preparation_v0.1.0.0\Templates -f c:\code\Latest\Templates.mstx `
+`WtsTool.exe package-task -n c:\code\Preparation_v0.1.0.0\Templates -f c:\code\Latest\Uwp.CS.Templates.mstx `
 
 ### Publish Package:
 Publishes a templates package to the specified environment.
 
-`WtsTool.exe publish -a "storage-account" -k "storage-key" -e "environment" -f "file" -v "version"`
+`WtsTool.exe publish -a "storage-account" -k "storage-key" -e "environment" -f "file" -v "version" -p "platform" -l "language" -w "wizard-version"`
 
 Where:
 * storage-account: Storage account where the templates are published to.
@@ -39,10 +41,13 @@ Where:
 * env: Environment. Valid values: Pro, Pre, Dev or Test
 * file: Mstx file to publish.
 * version: Version number for the templates package to be published.
+* platform: Platform the packages was build for.
+* language: Language the package was built for.
+* wizard-version: Wizard versions the package is compatible with.
 
 Example:
 
-`WtsTool.exe publish -a "myaccount" -f c:\templates\Templates.mstx -e Dev -k mykey -v 0.14.0.1`
+`WtsTool.exe publish -a "myaccount" -f c:\templates\Templates.mstx -e Dev -k mykey -v 0.14.0.1` -p "Uwp" -l "CS" -w "0.14"
 
 ### List Versions
 Lists all available versions from an environment.
@@ -62,7 +67,7 @@ Example:
 ### Download package
 Downloads the specified package
 
-`WTSTool.exe download -e "env"- v "version" -d "destination-dir"`
+`WTSTool.exe download -e "env" -v "version" -d "destination-dir" -p "platform" -s "language"`
 
 Where:
 * env: Environment. Valid values: Pro, Pre, Dev or Test
@@ -70,10 +75,14 @@ Where:
 * destination-dir: Destination directory for download.
 * latest: Download the latest available version of templates package for the specified environment.
 * c (config): Download the configuration file from the CDN.
+* p (platform): Downloads a templates package for the specified platform.
+* s (source-language): Downloads a templates package for the specified language.
+
+
 	
 Example: 
 
-`WTSTool.exe download -e "Dev"- v "0.14" -d "c:\temp"`
+`WTSTool.exe download -e "Dev" -v "0.14" -d "c:\temp" -p "Uwp" -s "CS"`
 
 ### Package Info: 
 Gets the info for a specified package
