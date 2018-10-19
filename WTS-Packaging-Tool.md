@@ -87,19 +87,19 @@ Example:
 ### Package Info: 
 Gets the info for a specified package
 
-`WtsTool.exe package-task -i "package_filename"`
+`WtsPackagingTool.exe package-task -i "package_filename"`
 
 Where: 
 * package_filename: Filename of the package you want to get the info for.
 
 Example:
 
-`WtsTool.exe info -i c:\code\Latest\Templates.mstx `
+`WtsPackagingTool.exe info -i c:\code\Latest\Templates.mstx `
 
 ### Extract Package:
 Extracts the package content.
 
-`WtsTool.exe package-task -x "package_filename" -d "destination-dir"`
+`WtsPackagingTool.exe package-task -x "package_filename" -d "destination-dir"`
 
 Where:
 * package_filename: Package file name you want to extract the contents for
@@ -107,7 +107,7 @@ Where:
 
 Example:
 
-`WTSTool.exe package-task -x "C:\temp\Templates.mstx" -d "c:\temp"`
+`WtsPackagingTool.exe package-task -x "C:\temp\Templates.mstx" -d "c:\temp"`
 
 
 
