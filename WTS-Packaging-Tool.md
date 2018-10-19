@@ -1,9 +1,9 @@
-The WTS Packaging Tool is located [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/dev/code/tools/WtsTool). It is mainly used to prepare and publish template packages, but has also functionality to list, download and get info from available packages.
+The WTS Packaging Tool is located [here](https://github.com/Microsoft/WindowsTemplateStudio/tree/dev/code/tools/WtsPackagingTool). It is mainly used to prepare and publish template packages, but has also functionality to list, download and get info from available packages.
 
 ### Prepare package 
 Allows you to prepare a folder for packaging. Gives the possibility to exclude folders from the final package and adds a file with the version information to the package.
 
-`WtsTool.exe package-task -p "prepare_dir" -e "exclude" -v "version"  -t "target-platform" -l "language"`
+`WtsPackagingTool.exe package-task -p "prepare_dir" -e "exclude" -v "version"  -t "target-platform" -l "language"`
 
 where:
 * prepare_dir: folder to be copied. This will normally point to your local template repository folder, [folder_you_cloned_WTS]\templates.  
@@ -14,12 +14,12 @@ where:
 
 Example:
 
-`WtsTool package-task -p c:\code\WTS\templates -e "StyleCop" -v 0.1.0.0  -t "Uwp" -l "C#"`
+`WtsPackagingTool.exe package-task -p c:\code\WTS\templates -e "StyleCop" -v 0.1.0.0  -t "Uwp" -l "C#"`
 
 ### Create Package
 Allows you to create a package from a folder. If you specify a cert thumbprint the package will be signed.  
 
-`WtsTool.exe package-task -n "template_folder" -f "out-file" -c "cert"`
+`WtsPackagingTool.exe package-task -n "template_folder" -f "out-file" -c "cert"`
 
 Where:
 * template_folder: contents in the folder specified in this option will be used to create the package, specify here the template folder resulting from the prepare-package command
@@ -28,12 +28,12 @@ Where:
 
 Example:
 
-`WtsTool.exe package-task -n c:\code\Preparation_v0.1.0.0\Templates -f c:\code\Latest\Uwp.CS.Templates.mstx `
+`WtsPackagingTool.exe package-task -n c:\code\Preparation_v0.1.0.0\Templates -f c:\code\Latest\Uwp.CS.Templates.mstx `
 
 ### Publish Package:
 Publishes a templates package to the specified environment.
 
-`WtsTool.exe publish -a "storage-account" -k "storage-key" -e "environment" -f "file" -v "version" -p "platform" -l "language" -w "wizard-version"`
+`WtsPackagingTool.exe publish -a "storage-account" -k "storage-key" -e "environment" -f "file" -v "version" -p "platform" -l "language" -w "wizard-version"`
 
 Where:
 * storage-account: Storage account where the templates are published to.
@@ -47,12 +47,12 @@ Where:
 
 Example:
 
-`WtsTool.exe publish -a "myaccount" -f c:\templates\Templates.mstx -e Dev -k mykey -v 0.14.0.1` -p "Uwp" -l "CS" -w "0.14"
+`WtsPackagingTool.exe publish -a "myaccount" -f c:\templates\Templates.mstx -e Dev -k mykey -v 0.14.0.1` -p "Uwp" -l "C#" -w "0.14"
 
 ### List Versions
 Lists all available versions from an environment.
 
-`WtsTool.exe list-version -e "env" -s -d -b`
+`WtsPackagingTool.exe list-version -e "env" -s -d -b`
 
 Where:
 * env: Environment. Valid values: Pro, Pre, Dev or Test
@@ -62,12 +62,12 @@ Where:
 
 Example: 
 
-`WTSTool.exe list-versions -e "Dev" -d`
+`WtsPackagingTool.exe list-versions -e "Dev" -d`
 
 ### Download package
 Downloads the specified package
 
-`WTSTool.exe download -e "env" -v "version" -d "destination-dir" -p "platform" -s "language"`
+`WtsPackagingTool.exe download -e "env" -v "version" -d "destination-dir" -p "platform" -s "language"`
 
 Where:
 * env: Environment. Valid values: Pro, Pre, Dev or Test
@@ -82,7 +82,7 @@ Where:
 	
 Example: 
 
-`WTSTool.exe download -e "Dev" -v "0.14" -d "c:\temp" -p "Uwp" -s "CS"`
+`WtsPackagingTool.exe download -e "Dev" -v "0.19" -d "c:\temp" -p "Uwp" -s "C#"`
 
 ### Package Info: 
 Gets the info for a specified package
