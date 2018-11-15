@@ -3,6 +3,11 @@
    * Ensure Pre-release version has been delivered 
    * Use Pre-Release Feed to install latest Pre-Release generated (https://www.myget.org/F/windows-template-studio-prerelease/vsix/) 
    * Test extension on current windows version and previous version
+     * Test New Project
+     * Test Right click
+     * Test breaking change messages
+     * Test installation on different VS versions + concurrent installation)
+
 	
 2. Ensure VB Templates are in sync
 	* Run https://github.com/Microsoft/WindowsTemplateStudio/blob/dev/_utils/Synchronize-Files-Used-By-VisualBasic-Templates.ps1 to make sure that any non-code changes made to C# templates are copied to their VB equivalent
