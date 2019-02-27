@@ -3,7 +3,8 @@
 	* Run https://github.com/Microsoft/WindowsTemplateStudio/blob/dev/_utils/List-CSharp-Templates-Without-VisualBasic-Equivalents.ps1 to ensure that VB versions of any new C# templates have been created.
 	* Run the tests `GenerateAllPagesAndFeaturesAndCheckWithVBStyleAsync` and `EnsureProjectsGeneratedWithDifferentLanguagesAreEquivalentAsync` (both in the Templates.Test project) as these are not part of any automated process. The first is the VB equivalent of StyleCop, the second looks for differences in apps generated with the same pages/features built with C# & VB.
 
-2. Ensure Pre-Release available and tested 
+2. Check if nuget packages need updates and revisit external issues, to see whats fixed.
+3. Ensure Pre-Release available and tested 
    * Ensure Pre-Release build has run successfully & last interactive tests has passed.  
    * Ensure Pre-release version has been delivered 
    * Use Pre-Release Feed to install latest Pre-Release generated (https://www.myget.org/F/windows-template-studio-prerelease/vsix/) 
