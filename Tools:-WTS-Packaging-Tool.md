@@ -28,7 +28,7 @@ Where:
 
 Example:
 
-`WtsPackagingTool.exe package-task -n c:\code\Preparation_v0.1.0.0\Templates -f c:\code\Latest\Uwp.CS.Templates.mstx `
+`WtsPackagingTool.exe package-task -n c:\code\Preparation_v0.1.0.0\Templates\ -f c:\code\Latest\Uwp.CS.Templates.mstx `
 
 ### Publish Package:
 Publishes a templates package to the specified environment.
