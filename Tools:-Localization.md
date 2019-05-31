@@ -16,7 +16,7 @@ where:
 
 	- original: contains the locatable files found in the "original_WTS_project_folder" folder.
 	- actual: contains the locatable files found in the "actual_WTS_project_folder" folder.
-	- diff: contains the files with differences between the "actual" and "original" folder, maintaining the WTS folder structure and variations of all the languages.    
+	- diff: contains the files with differences between the "actual" and "original" folder, maintaining the WTS folder structure and variations of all the languages (in .resx files, contains only changed resources).   
 
 Example:
 
@@ -24,7 +24,22 @@ Example:
 
 Once the extractor is done we will send the contents of the "diff" folder to the translation team. We will also create a tag in the current commit of the dev branch. So we mark the last sending of localizable files and the next time we use the tool, we will use this tag to obtain "original_WTS_project_folder".
 
-When the translated files are returned and are verified, we commit to github to update WTS with last variation languages.
+### Merge translated files to WTS
+
+When the translated files are returned and are verified, we can merge to update WTS resource files. To do we execute the following command:
+
+	Localization merge -s "translation_files_folder" -d "WTS_project_folder"
+
+where:
+
+- translation_files_folder: folder that contains the translated resource files.
+- WTS_project_folder: current version of WTS.
+
+Example:
+
+	localization merge -s "C:\Users\myusers\Desktop\translateFilesFolder" -d "C:\Users\myuser\Documents\Projects\WindowsTemplateStudio"
+
+Once translations files are merged and verified we commit to github to update WTS.
 
 ### Verify localization files
 
@@ -36,6 +51,21 @@ Example:
 
 	localization verify -s "C:\Users\myuser\Documents\Projects\WindowsTemplateStudio"
 
+### Generate templates language files
+
+When we created a template, we need to create translation files for template.json and description.md. To simplify this process, we can use LocalizationTool with the gen command:
+
+	localization gen -s "WTS_templates_folder"
+
+where:
+
+- WTS_templates_folder:  folder that contains source files for templates.
+
+example:
+
+	localization gen -s "C:\Users\myuser\Documents\Projects\WindowsTemplateStudio\templates"
+
+This command generates all missing translation files for all templates in the selected folder. For this, it will take as reference the original .json or .md file.
 
 
 
