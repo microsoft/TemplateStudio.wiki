@@ -13,6 +13,7 @@
      * Test Right click
      * Test breaking change messages
      * Test installation on different VS versions + concurrent installation)
-     * Verify docs are complete
+     * Verify docs are complete + (all new pages and features included)
+   * Publish generated app to store and install and test from there
 
 	
