@@ -1,6 +1,4 @@
 ### General notes:
-- [3rd party libraries](https://github.com/microsoft/WindowsTemplateStudio/wiki/3rd-party-libraries---updates-and-breaking-changes)
-- [How to](https://github.com/microsoft/WindowsTemplateStudio/wiki/How-to...)
 - [Visual Basic](https://github.com/microsoft/WindowsTemplateStudio/wiki/Visual-Basic)
 
 
