@@ -10,7 +10,7 @@
 
 ### Tools:
 - [Localization Tool](https://github.com/microsoft/WindowsTemplateStudio/wiki/Tools:-Localization)
-- [Packaging Tool](https://github.com/microsoft/WindowsTemplateStudio/wiki/Tools:-WTS-Packaging-Tool)
+- [Packaging Tool](https://github.com/microsoft/CoreTemplateStudio/wiki/Tools:-WTS-Packaging-Tool)
 
 ### Archive:
 - [Accessibility](https://github.com/microsoft/WindowsTemplateStudio/wiki/Accessibility)
