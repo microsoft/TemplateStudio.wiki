@@ -1,4 +1,4 @@
-Welcome to the WindowsTemplateStudio wiki!
+# Welcome to the WindowsTemplateStudio wiki! 
 
 Here is where we'll be keeping our notes and thoughts. 
 
