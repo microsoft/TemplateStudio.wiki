@@ -8,7 +8,7 @@
    * ResourceUsageTests
    * TemplateJsonLanguageConsistencyTests
    * VisualComparisonTests
-3. Check if nuget packages need updates and revisit external issues, to see whats fixed.
+3. Check if nuget packages need updates (templates and extension code) and revisit external issues, to see whats fixed.
 4. Ensure Pre-Release available and tested 
    * Ensure Pre-Release build has run successfully & last interactive tests has passed.  
    * Ensure Pre-release version has been delivered 
